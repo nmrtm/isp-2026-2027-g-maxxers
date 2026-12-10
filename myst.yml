@@ -5,7 +5,7 @@ version: 1
 project:
   # An id unique in the journal.
   # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
+  id: isp-2026-2027-g-maxxers
   title: CHANGE-ME (your paper title)
   github: https://github.com/impact-scholars/isp-2026-2027-g-maxxers
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
