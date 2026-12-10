@@ -9,11 +9,11 @@ project:
   title: CHANGE-ME (your paper title)
   github: https://github.com/impact-scholars/isp-2026-2027-g-maxxers
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
+  authors:
+    - name:
+        given: Namrata
+        family: Muralidharan
+      orcid: 0000-0002-5697-2058
   #     affiliations:
   #       - Your Institution
   #     email: you@example.org
@@ -21,9 +21,9 @@ project:
   #     roles:
   #       - conceptualization
   #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
+  keywords:
+    - keyword one
+    - keyword two
   # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
     - bib.bib
