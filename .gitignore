@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 outputs/
 notebooks/allen_data/
 original_MVR_Code_Neuromatch/
@@ -15,14 +14,8 @@ arm64/
 
 # copied from the repo 
 
-=======
->>>>>>> d47b7fd0c128dba0bca3621848faa9bb711b9d6a
 # Written by `oak build`, `oak start` and `oak validate`; your myst.yml is never modified. Safe to delete.
 myst.oak.yml
 
 # MyST build outputs
-<<<<<<< HEAD
 _build/
-=======
-_build/
->>>>>>> d47b7fd0c128dba0bca3621848faa9bb711b9d6a
