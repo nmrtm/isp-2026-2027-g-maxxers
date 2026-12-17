@@ -1,7 +1,0 @@
-connection_id,species,file,pre_channel,post_channel,protocol,n_sweeps_used,lat20_ms,jitter20_ms,possible_polysynaptic,poly_flags
-mouse_conn_1,mouse,2017_09_25_0001.abf,IN 1,IN 3,7+R @20Hz,23,2.49,1.33,True,jitter 1.3 ms > 1.0 ms
-mouse_conn_2,mouse,2018_05_02_0026.abf,IN 3,IN 2,7+R @5Hz,50,1.73,1.47,True,jitter 1.5 ms > 1.0 ms
-mouse_conn_3,mouse,2018_09_20_0020.abf,IN 3,IN 1,7+R @20Hz,30,1.33,1.34,True,jitter 1.3 ms > 1.0 ms
-mouse_conn_4,mouse,2018_09_20_0020.abf,IN 3,IN 2,7+R @20Hz,30,1.55,0.99,False,
-mouse_conn_5,mouse,2020_01_29_0005.abf,IN 2,IN 0,7+R @5Hz,50,3.18,0.82,False,
-mouse_conn_6,mouse,2020_02_10_0005.abf,IN 0,IN 3,7+R @5Hz,50,1.8,0.5,False,
