@@ -5,5 +5,7 @@ mechanisms/
 python3_migration_update/
 tests/
 data/
+Hunt_exploration_14.12.26
+OBI_notebooks/
 ._*
 __pycache__/
