@@ -9,7 +9,8 @@ Hunt_exploration_14.12.26/
 OBI_notebooks/
 ._*
 __pycache__/
-
+.vscode/
+arm64/
 
 # copied from the repo 
 
