@@ -9,3 +9,12 @@ Hunt_exploration_14.12.26/
 OBI_notebooks/
 ._*
 __pycache__/
+
+
+# copied from the repo 
+
+# Written by `oak build`, `oak start` and `oak validate`; your myst.yml is never modified. Safe to delete.
+myst.oak.yml
+
+# MyST build outputs
+_build/
