@@ -1,0 +1,14 @@
+# Packages used by the legacy code (originally run with Python 3.7, some parts with Python 2).
+# Not pinned: part of the task is to choose current versions and make the code work with them.
+numpy
+scipy          # NOTE: scipy.weave (used by mvr/ou.py, mvr/autocorr.py) no longer exists
+matplotlib
+pandas
+h5py
+seaborn
+deap           # genetic algorithm used for the TM fit in Barros-Zulaica et al. 2019
+bluepyopt      # alternative TM fitting (tm_evaluator*.py)
+peakutils
+pyabf          # reading the Hunt et al. .abf recordings
+neuron         # only for notebooks/older_versions/Check_TM_fitting_with_NEURON_2020.ipynb
+# aisynphys   # needed for the new analysis of the Allen Synaptic Physiology data

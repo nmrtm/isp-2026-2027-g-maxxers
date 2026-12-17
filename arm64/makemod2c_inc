@@ -1,0 +1,16 @@
+TsodyksMarkram_AMPA_NMDA.cpp: /var/folders/r3/20vxfkdn06q1gs5plztt2_bm0000gn/T/tmp.VN4DlPK1lb/TsodyksMarkram_AMPA_NMDA.mod $(NOCMODL)
+	@printf " -> $(C_GREEN)NMODL$(C_RESET) $<\\n"
+	(cd "/var/folders/r3/20vxfkdn06q1gs5plztt2_bm0000gn/T/tmp.VN4DlPK1lb";  MODLUNIT=$(NRNUNITS) $(NOCMODL) "TsodyksMarkram_AMPA_NMDA.mod"  -o "/Users/namratamuralidharan/Desktop/Neuroscience/ISP/MVR_CODE_NeuroMatch/arm64" )
+
+./TsodyksMarkram_AMPA_NMDA.o: TsodyksMarkram_AMPA_NMDA.cpp
+	@printf " -> $(C_GREEN)Compiling$(C_RESET) /Users/namratamuralidharan/Desktop/Neuroscience/ISP/MVR_CODE_NeuroMatch/arm64/$<\\n"
+	$(CXXCOMPILE) -I"/var/folders/r3/20vxfkdn06q1gs5plztt2_bm0000gn/T/tmp.VN4DlPK1lb" $(INCLUDES) -fPIC -c "/Users/namratamuralidharan/Desktop/Neuroscience/ISP/MVR_CODE_NeuroMatch/arm64/$<" -o $@
+
+vecevent.cpp: /var/folders/r3/20vxfkdn06q1gs5plztt2_bm0000gn/T/tmp.VN4DlPK1lb/vecevent.mod $(NOCMODL)
+	@printf " -> $(C_GREEN)NMODL$(C_RESET) $<\\n"
+	(cd "/var/folders/r3/20vxfkdn06q1gs5plztt2_bm0000gn/T/tmp.VN4DlPK1lb";  MODLUNIT=$(NRNUNITS) $(NOCMODL) "vecevent.mod"  -o "/Users/namratamuralidharan/Desktop/Neuroscience/ISP/MVR_CODE_NeuroMatch/arm64" )
+
+./vecevent.o: vecevent.cpp
+	@printf " -> $(C_GREEN)Compiling$(C_RESET) /Users/namratamuralidharan/Desktop/Neuroscience/ISP/MVR_CODE_NeuroMatch/arm64/$<\\n"
+	$(CXXCOMPILE) -I"/var/folders/r3/20vxfkdn06q1gs5plztt2_bm0000gn/T/tmp.VN4DlPK1lb" $(INCLUDES) -fPIC -c "/Users/namratamuralidharan/Desktop/Neuroscience/ISP/MVR_CODE_NeuroMatch/arm64/$<" -o $@
+
