@@ -5,3 +5,5 @@ mechanisms/
 python3_migration_update/
 tests/
 data/
+._*
+__pycache__/
